@@ -16,7 +16,7 @@ html {
 
 /* SECCIÓN INICIO */
 #inicio {
-    background: linear-gradient(rgba(121, 235, 228, 0.7), rgba(182, 236, 232, 0.85)), url("../assets/fondodepantalla.jpg");
+    background: linear-gradient(rgba(121, 235, 228, 0.7), rgba(182, 236, 232, 0.85)), url("/assets/fondo de pantalla.jpg");
     background-size: cover;
     background-position: center center;
     height: 100vh;
@@ -160,4 +160,94 @@ html {
 #sobreMi .sobreMi a:hover {
     background-color: rgb(146, 223, 227);
     color: rgb(132, 226, 229);
+}
+
+/* SECCIÓN SERVICIOS */
+#Servicios {
+    padding: 100px 15px;
+    text-align: center;
+    background-color: aliceblue;
+}
+
+#Servicios .titulo-seccion {
+    font-size: 22px;
+    text-transform: uppercase;
+    color: rgb(0, 0, 0);
+    text-decoration: underline;
+    text-decoration-color: rgb(131, 219, 224);
+    text-decoration-thickness: 5px;
+}
+
+#Servicios .fila {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+#Servicios .fila .Servicios {
+    max-width: 340px;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    border: 2px solid rgb(182, 236, 232);
+    transition: 0.4s ease;
+}
+
+#Servicios .fila .Servicios:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(86, 186, 197, 0.35);
+}
+
+#Servicios .fila .Servicios .icono {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: rgb(182, 236, 232);
+    color: rgb(28, 125, 136);
+    font-size: 26px;
+    margin-bottom: 15px;
+    transition: 0.4s ease;
+}
+
+#Servicios .fila .Servicios:hover .icono {
+    background-color: rgb(99, 225, 234);
+    color: #ffffff;
+    transform: scale(1.08) rotate(-6deg);
+}
+
+#Servicios .fila .Servicios ul {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+#Servicios .fila .Servicios ul li {
+    background-color: aliceblue;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 13px;
+}
+
+#Servicios .fila .Servicio h4{
+    font-size: 22px;
+    margin-bottom: 25px;
+
+}
+
+#Servicios .fila .Servicio .icono{
+    display: inline-block;
+    width: 60px;
+    border-radius: 50%;
+    background-color: aliceblue;
+    padding: 20px;
+    margin-bottom: 25px;
 }
